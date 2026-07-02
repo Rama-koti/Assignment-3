@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Report Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Student Report Card</h1>
+
+        <form id="studentForm">
+
+            <label>Student Name</label>
+            <input type="text" id="name">
+            <span class="error" id="nameError"></span>
+
+            <label>Class</label>
+            <select id="className">
+                <option value="">Select Class</option>
+                <option>Class 6</option>
+                <option>Class 7</option>
+                <option>Class 8</option>
+                <option>Class 9</option>
+                <option>Class 10</option>
+            </select>
+
+            <label>Mathematics</label>
+            <input type="number" id="math">
+            <span class="error" id="mathError"></span>
+
+            <label>Science</label>
+            <input type="number" id="science">
+            <span class="error" id="scienceError"></span>
+
+            <label>English</label>
+            <input type="number" id="english">
+            <span class="error" id="englishError"></span>
+
+            <label>History</label>
+            <input type="number" id="history">
+            <span class="error" id="historyError"></span>
+
+            <label>Computer Science</label>
+            <input type="number" id="computer">
+            <span class="error" id="computerError"></span>
+
+            <div class="btn-group">
+                <button type="submit">Add Student</button>
+                <button type="button" id="clearBtn">Clear Form</button>
+                <button type="button" id="removeBtn">Remove Last Student</button>
+            </div>
+
+        </form>
+
+        <h2>Student Records</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Class</th>
+                    <th>Math</th>
+                    <th>Science</th>
+                    <th>English</th>
+                    <th>History</th>
+                    <th>Computer</th>
+                    <th>Total</th>
+                    <th>%</th>
+                    <th>Grade</th>
+                    <th>Result</th>
+                </tr>
+            </thead>
+
+            <tbody id="tableBody"></tbody>
+        </table>
+
+        <div id="summary"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
